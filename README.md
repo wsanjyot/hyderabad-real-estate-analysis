@@ -50,7 +50,7 @@ Ongoing listings are larger and priced higher per sq.ft, but they are also newer
 - **RERA:** [result, compared within each status].
 
 ## Power BI Dashboard
-4-page report built on `data/clean/realestate_final.csv`. File: 4-page report built on the cleaned dataset. PDF export: [`powerbi/realEstate.pdf`](powerbi/realEstate.pdf). The `.pbix` is not included, because it embeds the scraped data.
+4-page report built on `data/clean/realestate_final.csv`. File: 4-page report built on the cleaned dataset. PDF export: [`powerbi/realEstate.pdf`](realEstate.pdf). The `.pbix` is not included, because it embeds the scraped data.
 
 | Page | Content |
 |---|---|
