@@ -1,0 +1,25 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Scraped data (third-party content, see README "Scraping Ethics")
+data/raw/
+data/clean/
+page*.html
+commonfloor_raw*.csv
+
+# Power BI file embeds the data, so it is excluded too (screenshots stay in images/)
+*.pbix
+
+# Secrets and local config
+.env
+*.env
+config.ini
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
